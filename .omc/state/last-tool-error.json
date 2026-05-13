@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"git rm --cached -r .omc/ && echo \\\".omc\\\" >> .gitignore && git add -A && git status\"}",
+  "error": "Exit code 1\nerror: 如下文件其暂存的内容和工作区及 HEAD 中的都不一样：\n    .omc/state/hud-stdin-cache.json\n（使用 -f 强制删除）",
+  "timestamp": "2026-05-13T09:04:02.920Z",
+  "retry_count": 1
+}
